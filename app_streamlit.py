@@ -75,5 +75,3 @@ if st.button("Predict", type="primary"):
         
         st.write("Class probabilities:")
         st.bar_chart({"probability": probs})
-
-
